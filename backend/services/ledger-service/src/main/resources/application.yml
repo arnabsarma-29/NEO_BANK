@@ -34,7 +34,7 @@ neobank:
       transfer-token: ${NEOBANK_INTERNAL_TRANSFER_TOKEN:dev-transfer-to-ledger-token-secret-local}
   ledger:
     outbox:
-      enabled: ${NEOBANK_LEDGER_OUTBOX_ENABLED:false}
+      enabled: ${NEOBANK_LEDGER_OUTBOX_ENABLED:true}
       delay-ms: ${NEOBANK_LEDGER_OUTBOX_DELAY_MS:2000}
       initial-delay-ms: ${NEOBANK_LEDGER_OUTBOX_INITIAL_DELAY_MS:2000}
       max-retries: 5

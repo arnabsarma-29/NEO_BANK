@@ -32,7 +32,7 @@ spring:
 neobank:
   account:
     kafka:
-      enabled: ${NEOBANK_ACCOUNT_KAFKA_ENABLED:false}
+      enabled: ${NEOBANK_ACCOUNT_KAFKA_ENABLED:true}
   kafka:
     topics:
       transaction-created: ${KAFKA_TOPIC_TRANSACTION_CREATED:ledger.transaction-created}
